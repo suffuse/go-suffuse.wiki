@@ -1,1 +1,1 @@
-Welcome to the go-suffuse wiki!
+Try [[Go Tips]].
